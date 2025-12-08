@@ -27,17 +27,17 @@ Outputs the following columns in CSV format:
 | Column | Description |
 |------|------|
 | name | Package name |
+| description | Package description |
 | version | Version number |
 | license | License type (formulae only) |
-| description | Package description |
 
 ## Example Output
 
 ```csv
-"name","version","license","description"
-"git","2.43.0","GPL-2.0-only","Distributed revision control system"
-"jq","1.7.1","MIT","Lightweight and flexible command-line JSON processor"
-"visual-studio-code","1.85.1","","Code editing. Redefined"
+"name","description","version","license"
+"git","Distributed revision control system","2.43.0","GPL-2.0-only"
+"jq","Lightweight and flexible command-line JSON processor","1.7.1","MIT"
+"visual-studio-code","Code editing. Redefined","1.85.1",""
 ```
 
 ## Features
@@ -76,17 +76,17 @@ CSV 形式で以下の列を出力:
 | 列名 | 説明 |
 |------|------|
 | name | パッケージ名 |
+| description | パッケージの説明 |
 | version | バージョン番号 |
 | license | ライセンス種別（formulaeのみ） |
-| description | パッケージの説明 |
 
 ## 出力例
 
 ```csv
-"name","version","license","description"
-"git","2.43.0","GPL-2.0-only","Distributed revision control system"
-"jq","1.7.1","MIT","Lightweight and flexible command-line JSON processor"
-"visual-studio-code","1.85.1","","Code editing. Redefined"
+"name","description","version","license"
+"git","Distributed revision control system","2.43.0","GPL-2.0-only"
+"jq","Lightweight and flexible command-line JSON processor","1.7.1","MIT"
+"visual-studio-code","Code editing. Redefined","1.85.1",""
 ```
 
 ## 機能
